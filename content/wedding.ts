@@ -17,9 +17,8 @@ export const wedding = {
     numeric: "09.26.2027",
     long: "Saturday, September 26, 2027",
     iso: "2027-09-26",
-    // Countdown target: midnight Eastern on the wedding day.
-    // Change to the ceremony time once you have it, e.g. "2027-09-26T16:30:00-04:00"
-    countdownTarget: "2027-09-26T00:00:00-04:00",
+    // Countdown target: ceremony start, 6:00 PM Eastern (EDT)
+    countdownTarget: "2027-09-26T18:00:00-04:00",
   },
 
   // Words that scroll across the rose strip under the banner
@@ -48,9 +47,9 @@ export const wedding = {
   },
 
   schedule: [
-    { time: "[TIME]", title: "Ceremony", detail: "On the beach at the Crescent Beach Club" },
-    { time: "[TIME]", title: "Cocktail Hour", detail: "[Location at the club]" },
-    { time: "[TIME]", title: "Reception", detail: "[Location at the club]" },
+    { time: "6:00 PM", title: "Ceremony", detail: "On the beach at the Crescent Beach Club. Be there by 5:30 to get a good seat!" },
+    { time: "6:30 – 7:30 PM", title: "Cocktail Hour", detail: "" },
+    { time: "7:30 – 11:30 PM", title: "Party Time", detail: "" },
   ],
 
   dressCode: {

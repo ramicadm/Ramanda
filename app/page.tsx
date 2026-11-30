@@ -102,7 +102,7 @@ export default function Home() {
                 <p className="event-time">{e.time}</p>
                 <div className="event-body">
                   <h3 className="event-title">{e.title}</h3>
-                  <p className="event-detail">{e.detail}</p>
+                  {e.detail ? <p className="event-detail">{e.detail}</p> : null}
                 </div>
               </Reveal>
             ))}
