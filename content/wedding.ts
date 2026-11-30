@@ -37,7 +37,7 @@ export const wedding = {
   heroPhotos: [
     { photo: "/photos/selfie.jpg", alt: "Ross and Amanda smiling together in a selfie" },
     { photo: "/photos/sunset.jpg", alt: "Ross and Amanda on a waterfront boardwalk at sunset" },
-    { photo: "/photos/kiss.jpg", alt: "Ross and Amanda sharing a kiss" },
+    { photo: "/photos/selfie-home.jpg", alt: "Amanda and Ross smiling together at home" },
   ],
 
   story: {
