@@ -61,17 +61,17 @@ export const wedding = {
   // role: leave "" to show just the name. photo: "/photos/name.jpg" or "" for initials
   party: {
     amanda: [
-      { name: "Cheryl Byer", role: "", photo: "" },
-      { name: "Bob Byer", role: "", photo: "" },
-      { name: "Rachel Byer", role: "", photo: "" },
+      { name: "Cheryl Byer", role: "Mother of the Bride", photo: "" },
+      { name: "Bob Byer", role: "Father of the Bride", photo: "" },
+      { name: "Rachel Byer", role: "Maid of Honor · Sister of the Bride", photo: "" },
       { name: "Kai Hecht", role: "Ring Bearer", photo: "" },
       { name: "Tyler Hecht", role: "Officiant", photo: "" },
     ] as Person[],
     ross: [
-      { name: "Ross Amico Sr.", role: "", photo: "" },
-      { name: "Carole Amico", role: "", photo: "" },
-      { name: "Eric Amico", role: "", photo: "" },
-      { name: "Olivia Amico", role: "", photo: "" },
+      { name: "Ross Amico Sr.", role: "Father of the Groom", photo: "" },
+      { name: "Carole Amico", role: "Mother of the Groom", photo: "" },
+      { name: "Eric Amico", role: "Best Man · Brother of the Groom", photo: "" },
+      { name: "Olivia Amico", role: "Daughter of Honor · Daughter of the Groom", photo: "" },
     ] as Person[],
   },
 };
