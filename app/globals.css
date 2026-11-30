@@ -1,4 +1,4 @@
-/* Option B · Beach Club Script, coastal pass
+/* Option B · coastal pass (display type: Cormorant Garamond italic)
    Palette: sage green, white, dusty rose — softened with sand, seafoam and a sunset sky */
 :root {
   --sage: #5f7a63;
@@ -14,7 +14,7 @@
   --ink: #33403a;
   --white: #ffffff;
 
-  --script: "Pinyon Script", cursive;
+  --script: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Lato", system-ui, sans-serif;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -43,8 +43,9 @@ a { color: inherit; text-decoration: none; }
 .script-title {
   margin: 0;
   font-family: var(--script);
-  font-weight: 400;
-  font-size: clamp(54px, 8vw, 80px);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(50px, 7vw, 72px);
   line-height: 1.1;
   color: var(--sage-deep);
   text-align: center;
@@ -74,7 +75,7 @@ a { color: inherit; text-decoration: none; }
   backdrop-filter: blur(14px) saturate(1.3);
   box-shadow: 0 1px 0 rgba(95, 122, 99, 0.12), 0 8px 28px rgba(63, 90, 69, 0.08);
 }
-.nav-mark { font-family: var(--script); font-size: 32px; line-height: 1; padding: 6px 0; }
+.nav-mark { font-family: var(--script); font-style: italic; font-weight: 600; font-size: 28px; line-height: 1; padding: 6px 0; }
 .nav-links {
   display: flex;
   flex-wrap: wrap;
@@ -132,9 +133,11 @@ a { color: inherit; text-decoration: none; }
 .hero-names {
   margin: 0;
   font-family: var(--script);
-  font-weight: 400;
-  font-size: clamp(70px, 11vw, 140px);
-  line-height: 1.05;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(64px, 10vw, 124px);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
 }
 .hero-full { margin: 0; font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; }
 .hero-meta {
@@ -186,7 +189,7 @@ a { color: inherit; text-decoration: none; }
 }
 .count-num { font-size: 32px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--sage-deep); }
 .count-label { font-size: 10px; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--rose-text); }
-.countdown-done { margin: 18px 0 0; font-family: var(--script); font-size: 48px; }
+.countdown-done { margin: 18px 0 0; font-family: var(--script); font-style: italic; font-size: 44px; }
 
 /* ── shore: snapshot collage + ticker ───── */
 .shore { position: relative; padding: 40px 5% 40px; background: var(--sand); }
@@ -241,7 +244,7 @@ a { color: inherit; text-decoration: none; }
   white-space: nowrap;
   color: var(--rose-text);
 }
-.ticker-script { font-family: var(--script); font-size: 34px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--sage-deep); }
+.ticker-script { font-family: var(--script); font-style: italic; font-size: 28px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--sage-deep); }
 .ticker-shell { color: var(--rose); font-size: 22px; letter-spacing: 0; }
 
 /* ── story ──────────────────────────────── */
@@ -355,7 +358,7 @@ a { color: inherit; text-decoration: none; }
   flex-direction: column;
   gap: 12px;
 }
-.footer-names { margin: 0; font-family: var(--script); font-size: 60px; line-height: 1.1; }
+.footer-names { margin: 0; font-family: var(--script); font-style: italic; font-weight: 500; font-size: 52px; line-height: 1.1; }
 .footer-meta { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.3em; }
 
 /* ── motion: entrances ─────────────────── */
