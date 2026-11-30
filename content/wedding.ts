@@ -17,7 +17,13 @@ export const wedding = {
     numeric: "09.26.2027",
     long: "Saturday, September 26, 2027",
     iso: "2027-09-26",
+    // Countdown target: midnight Eastern on the wedding day.
+    // Change to the ceremony time once you have it, e.g. "2027-09-26T16:30:00-04:00"
+    countdownTarget: "2027-09-26T00:00:00-04:00",
   },
+
+  // Words that scroll across the rose strip under the banner
+  ticker: ["Ross & Amanda", "09.26.2027", "Bayville, New York", "The Crescent Beach Club"],
 
   venue: {
     name: "The Crescent Beach Club",
