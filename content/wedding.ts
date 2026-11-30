@@ -72,6 +72,7 @@ export const wedding = {
       { name: "Carole Amico", role: "Mother of the Groom", photo: "" },
       { name: "Eric Amico", role: "Best Man · Brother of the Groom", photo: "" },
       { name: "Olivia Amico", role: "Daughter of Honor · Daughter of the Groom", photo: "" },
+      { name: "Sofia Amico", role: "Flower Girl · Niece of the Groom", photo: "" },
     ] as Person[],
   },
 };
