@@ -2,23 +2,12 @@ import { wedding, type Person } from "@/content/wedding";
 import Reveal from "@/components/Reveal";
 import Countdown from "@/components/Countdown";
 import Nav from "@/components/Nav";
-
-function Photo({ src, alt, tone, label }: { src: string; alt: string; tone: "rose" | "sage"; label: string }) {
-  return (
-    <div className="photo-frame">
-      {src ? (
-        <img src={src} alt={alt} />
-      ) : (
-        <div className={`placeholder ph-${tone}`} aria-hidden="true">{label}</div>
-      )}
-    </div>
-  );
-}
+import { HeroWaves, WaveEdge, Squiggle } from "@/components/Waves";
 
 function Member({ person, tone }: { person: Person; tone: "rose" | "sage" }) {
   return (
     <div className="member">
-      <div className={`avatar ph-${tone}`}>
+      <div className={`avatar avatar-${tone}`}>
         {person.photo ? <img src={person.photo} alt={person.name} /> : null}
       </div>
       <div>
@@ -36,7 +25,7 @@ function TickerRun({ hidden = false }: { hidden?: boolean }) {
       {words.map((word, i) => (
         <span className="ticker-item" key={i}>
           <span className={i % wedding.ticker.length === 0 ? "ticker-script" : ""}>{word}</span>
-          <span className="dot ticker-dot" aria-hidden="true" />
+          <span className="ticker-shell" aria-hidden="true">~</span>
         </span>
       ))}
     </div>
@@ -49,7 +38,9 @@ export default function Home() {
     <main>
       <Nav />
 
+      {/* Sunset over the Sound */}
       <header id="top" className="hero">
+        <div className="sun" aria-hidden="true" />
         <div className="hero-body">
           <p className="label hero-label hero-in" style={{ animationDelay: "0.1s" }}>Save the date</p>
           <h1 className="hero-names hero-in" style={{ animationDelay: "0.25s" }}>{w.couple.short}</h1>
@@ -63,28 +54,33 @@ export default function Home() {
             <Countdown targetIso={w.date.countdownTarget} />
           </div>
         </div>
+        <HeroWaves />
       </header>
 
-      <div className="ticker" aria-label={w.ticker.join(" · ")}>
-        <div className="ticker-track">
-          <TickerRun />
-          <TickerRun hidden />
+      {/* Snapshots on the sand */}
+      <section className="shore" aria-label="Photos">
+        <div className="snapshots">
+          {w.heroPhotos.map((p, i) => (
+            <Reveal key={i} delay={i * 0.15} className={`snap-wrap snap-${i + 1}`}>
+              <figure className="snap">
+                <img src={p.photo} alt={p.alt} loading={i === 1 ? "eager" : "lazy"} />
+              </figure>
+            </Reveal>
+          ))}
         </div>
-      </div>
+        <div className="ticker" aria-label={w.ticker.join(" · ")}>
+          <div className="ticker-track">
+            <TickerRun />
+            <TickerRun hidden />
+          </div>
+        </div>
+      </section>
 
-      <div className="photo-row">
-        {w.heroPhotos.map((p, i) => (
-          <Reveal key={i} delay={i * 0.12} className="photo-cell">
-            <Photo src={p.photo} alt={p.alt} tone={i % 2 ? "sage" : "rose"} label={`Photo ${i + 1}`} />
-          </Reveal>
-        ))}
-      </div>
-
-      <section id="story" className="section">
+      <section id="story" className="section story-wrap">
         <div className="story">
           <Reveal><h2 className="script-title">Our Story</h2></Reveal>
           <Reveal delay={0.1}><p className="body">{w.story.howWeMet}</p></Reveal>
-          <Reveal delay={0.15}><div className="rule" aria-hidden="true" /></Reveal>
+          <Reveal delay={0.15}><Squiggle /></Reveal>
           <Reveal delay={0.2}>
             <h3 className="label" style={{ color: "var(--rose-text)" }}>The Proposal</h3>
           </Reveal>
@@ -93,14 +89,16 @@ export default function Home() {
       </section>
 
       <section id="schedule" className="section schedule-wrap">
+        <WaveEdge color="var(--sand)" flip />
         <div className="schedule">
           <Reveal className="schedule-head">
             <h2 className="script-title">The Schedule</h2>
             <p className="label">{w.date.long}</p>
           </Reveal>
-          <div>
+          <ol className="timeline">
             {w.schedule.map((e, i) => (
-              <Reveal className="event" key={e.title} delay={i * 0.1}>
+              <Reveal as="li" className="event" key={e.title} delay={i * 0.12}>
+                <span className="event-marker" aria-hidden="true" />
                 <p className="event-time">{e.time}</p>
                 <div className="event-body">
                   <h3 className="event-title">{e.title}</h3>
@@ -108,7 +106,7 @@ export default function Home() {
                 </div>
               </Reveal>
             ))}
-          </div>
+          </ol>
           <div className="info-row">
             <Reveal className="info-card">
               <p className="label">Venue</p>
@@ -125,9 +123,10 @@ export default function Home() {
             </Reveal>
           </div>
         </div>
+        <WaveEdge color="var(--sand)" />
       </section>
 
-      <section id="party" className="section">
+      <section id="party" className="section party-wrap">
         <div className="party">
           <Reveal><h2 className="script-title">Wedding Party</h2></Reveal>
           <div className="party-cols">
@@ -148,6 +147,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
+        <WaveEdge color="var(--sand)" flip className="footer-wave" />
         <p className="footer-names">{w.couple.short}</p>
         <p className="footer-meta">{w.date.numeric} · {w.venue.name.toUpperCase()}</p>
       </footer>

@@ -33,11 +33,11 @@ export const wedding = {
       "https://www.google.com/maps/search/?api=1&query=The+Crescent+Beach+Club+333+Bayville+Ave+Bayville+NY+11709",
   },
 
-  // Three photos across the top of the page
+  // Snapshot collage under the banner (the middle one sits in front)
   heroPhotos: [
-    { photo: "", alt: "Ross and Amanda" },
-    { photo: "", alt: "Ross and Amanda" },
-    { photo: "", alt: "Ross and Amanda" },
+    { photo: "/photos/selfie.jpg", alt: "Ross and Amanda smiling together in a selfie" },
+    { photo: "/photos/sunset.jpg", alt: "Ross and Amanda on a waterfront boardwalk at sunset" },
+    { photo: "/photos/kiss.jpg", alt: "Ross and Amanda sharing a kiss" },
   ],
 
   story: {
