@@ -1,0 +1,67 @@
+// ─────────────────────────────────────────────────────────────
+//  ALL SITE TEXT LIVES HERE.
+//  Edit this file to change words, times, names and photos.
+//  Photos: drop files into /public/photos and set `photo` to
+//  "/photos/your-file.jpg". Leave it as "" to show a placeholder.
+// ─────────────────────────────────────────────────────────────
+
+export type Person = { name: string; role: string; photo: string };
+
+export const wedding = {
+  couple: {
+    short: "Ross & Amanda",
+    full: "Ross Amico · Amanda Byer",
+  },
+
+  date: {
+    numeric: "09.26.2027",
+    long: "Saturday, September 26, 2027",
+    iso: "2027-09-26",
+  },
+
+  venue: {
+    name: "The Crescent Beach Club",
+    address: "333 Bayville Ave, Bayville, NY 11709",
+    city: "Bayville, New York",
+    mapsUrl:
+      "https://www.google.com/maps/search/?api=1&query=The+Crescent+Beach+Club+333+Bayville+Ave+Bayville+NY+11709",
+  },
+
+  // Three photos across the top of the page
+  heroPhotos: [
+    { photo: "", alt: "Ross and Amanda" },
+    { photo: "", alt: "Ross and Amanda" },
+    { photo: "", alt: "Ross and Amanda" },
+  ],
+
+  story: {
+    howWeMet: "[How you met: a few sentences from Ross and Amanda.]",
+    proposal: "[Where, when and how it happened.]",
+  },
+
+  schedule: [
+    { time: "[TIME]", title: "Ceremony", detail: "On the beach at the Crescent Beach Club" },
+    { time: "[TIME]", title: "Cocktail Hour", detail: "[Location at the club]" },
+    { time: "[TIME]", title: "Reception", detail: "[Location at the club]" },
+  ],
+
+  dressCode: {
+    title: "[Dress code]",
+    detail: "[A line on attire. The ceremony is on sand.]",
+  },
+
+  party: {
+    amanda: [
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+    ] as Person[],
+    ross: [
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "[Name]", role: "[Role]", photo: "" },
+    ] as Person[],
+  },
+};
