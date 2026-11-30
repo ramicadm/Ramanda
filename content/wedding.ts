@@ -41,9 +41,10 @@ export const wedding = {
   ],
 
   story: {
-    howWeMet: "[How you met: a few sentences from Ross and Amanda.]",
+    howWeMet:
+      "She sent him a rose on Hinge. He accepted. After years of hopeless dates on both ends, all it took was one more first date. The most effortless connection. Everything just felt right. One date led to two, two led to three, and before you knew it they were falling in love with each other.",
     proposal:
-      "Some stories come full circle. Our second date was dinner at Joey's Bold Flavors in Oceanside, so when Ross was ready to ask the biggest question of his life, there was only one place it could happen. Same restaurant, much bigger question, and Amanda said yes. Turns out the bold flavors weren't the only thing worth going back for.",
+      "Some stories come full circle. Their second date was dinner at Joey's Bold Flavors in Oceanside, so when Ross was ready to ask the biggest question of his life, there was only one place it could happen. Same restaurant, much bigger question, and Amanda said yes. Turns out the bold flavors weren't the only thing worth going back for.",
   },
 
   schedule: [
