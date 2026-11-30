@@ -58,18 +58,20 @@ export const wedding = {
       "Dress to impress, beach edition: light suits, linen, sundresses and cocktail dresses. Ties optional. The ceremony is on the sand, so wedges or block heels are your friend, but please leave the flip flops at home.",
   },
 
+  // role: leave "" to show just the name. photo: "/photos/name.jpg" or "" for initials
   party: {
     amanda: [
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "Cheryl Byer", role: "", photo: "" },
+      { name: "Bob Byer", role: "", photo: "" },
+      { name: "Rachel Byer", role: "", photo: "" },
+      { name: "Kai Hecht", role: "Ring Bearer", photo: "" },
+      { name: "Tyler Hecht", role: "Officiant", photo: "" },
     ] as Person[],
     ross: [
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
-      { name: "[Name]", role: "[Role]", photo: "" },
+      { name: "Ross Amico Sr.", role: "", photo: "" },
+      { name: "Carole Amico", role: "", photo: "" },
+      { name: "Eric Amico", role: "", photo: "" },
+      { name: "Olivia Amico", role: "", photo: "" },
     ] as Person[],
   },
 };

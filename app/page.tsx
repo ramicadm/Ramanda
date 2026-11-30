@@ -4,15 +4,30 @@ import Countdown from "@/components/Countdown";
 import Nav from "@/components/Nav";
 import { HeroWaves, WaveEdge, Squiggle } from "@/components/Waves";
 
+function initials(name: string) {
+  return name
+    .replace(/\b(Sr|Jr)\.?$/i, "")
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w[0])
+    .slice(0, 2)
+    .join("")
+    .toUpperCase();
+}
+
 function Member({ person, tone }: { person: Person; tone: "rose" | "sage" }) {
   return (
     <div className="member">
       <div className={`avatar avatar-${tone}`}>
-        {person.photo ? <img src={person.photo} alt={person.name} /> : null}
+        {person.photo ? (
+          <img src={person.photo} alt={person.name} />
+        ) : (
+          <span className="avatar-initials" aria-hidden="true">{initials(person.name)}</span>
+        )}
       </div>
       <div>
         <p className="member-name">{person.name}</p>
-        <p className="member-role">{person.role}</p>
+        {person.role ? <p className="member-role">{person.role}</p> : null}
       </div>
     </div>
   );
