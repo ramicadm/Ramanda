@@ -42,7 +42,8 @@ export const wedding = {
 
   story: {
     howWeMet: "[How you met: a few sentences from Ross and Amanda.]",
-    proposal: "[Where, when and how it happened.]",
+    proposal:
+      "Some stories come full circle. Our second date was dinner at Joey's Bold Flavors in Oceanside, so when Ross was ready to ask the biggest question of his life, there was only one place it could happen. Same restaurant, much bigger question, and Amanda said yes. Turns out the bold flavors weren't the only thing worth going back for.",
   },
 
   schedule: [
