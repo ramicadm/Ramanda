@@ -53,8 +53,9 @@ export const wedding = {
   ],
 
   dressCode: {
-    title: "[Dress code]",
-    detail: "[A line on attire. The ceremony is on sand.]",
+    title: "Beach Formal",
+    detail:
+      "Dress to impress, beach edition: light suits, linen, sundresses and cocktail dresses. Ties optional. The ceremony is on the sand, so wedges or block heels are your friend, but please leave the flip flops at home.",
   },
 
   party: {
