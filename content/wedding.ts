@@ -57,6 +57,18 @@ export const wedding = {
     detail: "Dress to impress",
   },
 
+  // Bottom-of-page info cards. Add links later: links: [{ label: "Zola", url: "https://..." }]
+  registry: {
+    title: "Registries",
+    text: "Coming soon! Check back here for our registry details.",
+    links: [] as { label: string; url: string }[],
+  },
+  hotels: {
+    title: "Hotel Information",
+    text: "Coming soon! Hotel details for out-of-town guests will be posted here.",
+    links: [] as { label: string; url: string }[],
+  },
+
   // role: leave "" to show just the name. photo: "/photos/name.jpg" or "" for initials
   party: {
     amanda: [

@@ -4,6 +4,24 @@ import Countdown from "@/components/Countdown";
 import Nav from "@/components/Nav";
 import { HeroWaves, WaveEdge, Squiggle } from "@/components/Waves";
 
+function InfoIcon({ kind }: { kind: "gift" | "hotel" }) {
+  return (
+    <svg className="soon-icon" viewBox="0 0 24 24" aria-hidden="true">
+      {kind === "gift" ? (
+        <>
+          <rect x="3.5" y="8.5" width="17" height="4" rx="1" />
+          <path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5C10.5 5 7 4.5 7 6.6 7 8.2 9.8 8.5 12 8.5ZM12 8.5c1.5-3.5 5-4 5-1.9 0 1.6-2.8 1.9-5 1.9Z" />
+        </>
+      ) : (
+        <>
+          <path d="M3 20V6M3 16h18v4M21 16v-3.5a3 3 0 0 0-3-3h-7v6.5" />
+          <circle cx="7" cy="12" r="2" />
+        </>
+      )}
+    </svg>
+  );
+}
+
 function initials(name: string) {
   return name
     .replace(/\b(Sr|Jr)\.?$/i, "")
@@ -158,6 +176,30 @@ export default function Home() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="details" className="section soon-wrap" aria-label="Registries and hotel information">
+        <div className="soon-row">
+          {[
+            { info: w.registry, kind: "gift" as const },
+            { info: w.hotels, kind: "hotel" as const },
+          ].map(({ info, kind }, i) => (
+            <Reveal key={info.title} className="soon-card" delay={i * 0.12}>
+              <InfoIcon kind={kind} />
+              <h2 className="soon-title">{info.title}</h2>
+              <p className="soon-text">{info.text}</p>
+              {info.links.length > 0 ? (
+                <div className="soon-links">
+                  {info.links.map((l) => (
+                    <a key={l.url} className="pill" href={l.url} target="_blank" rel="noopener noreferrer">
+                      {l.label} →
+                    </a>
+                  ))}
+                </div>
+              ) : null}
+            </Reveal>
+          ))}
         </div>
       </section>
 

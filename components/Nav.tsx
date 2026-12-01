@@ -17,6 +17,7 @@ export default function Nav() {
         <a href="#story">Our Story</a>
         <a href="#schedule">Schedule</a>
         <a href="#party">Wedding Party</a>
+        <a href="#details">Registry &amp; Hotels</a>
       </div>
     </nav>
   );
