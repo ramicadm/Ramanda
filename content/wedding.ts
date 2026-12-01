@@ -54,8 +54,7 @@ export const wedding = {
 
   dressCode: {
     title: "Beach Formal",
-    detail:
-      "Dress to impress, beach edition: light suits, linen, sundresses and cocktail dresses. Ties optional. The ceremony is on the sand, so wedges or block heels are your friend, but please leave the flip flops at home.",
+    detail: "Dress to impress",
   },
 
   // role: leave "" to show just the name. photo: "/photos/name.jpg" or "" for initials
@@ -64,8 +63,8 @@ export const wedding = {
       { name: "Cheryl Byer", role: "Mother of the Bride", photo: "" },
       { name: "Bob Byer", role: "Father of the Bride", photo: "" },
       { name: "Rachel Byer", role: "Maid of Honor · Sister of the Bride", photo: "" },
-      { name: "Kai Hecht", role: "Ring Bearer", photo: "" },
-      { name: "Tyler Hecht", role: "Officiant", photo: "" },
+      { name: "Kai Hecht", role: "Ring Bearer · Cousin of the Bride", photo: "" },
+      { name: "Tyler Hecht", role: "Officiant · Cousin of the Bride", photo: "" },
     ] as Person[],
     ross: [
       { name: "Ross Amico Sr.", role: "Father of the Groom", photo: "" },
