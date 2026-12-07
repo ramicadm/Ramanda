@@ -3,6 +3,13 @@
 September 26, 2027 · The Crescent Beach Club · Bayville, NY
 Design: Option B "Beach Club Script" (sage green, white, dusty rose · Pinyon Script + Lato)
 
+## Live
+
+- https://rossandamanda.com (www redirects here)
+- Also: rossandamanda.vercel.app
+- Hosting: Vercel project `ramanda` (team ramicadms-projects), auto-deploys on every push to `main`
+- Domain: registered at Vercel, auto-renew on
+
 ## Run it locally (Cursor / VS Code terminal)
 
 ```bash
