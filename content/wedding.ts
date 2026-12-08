@@ -15,7 +15,7 @@ export const wedding = {
 
   date: {
     numeric: "09.26.2027",
-    long: "Saturday, September 26, 2027",
+    long: "Sunday, September 26, 2027",
     iso: "2027-09-26",
     // Countdown target: ceremony start, 6:00 PM Eastern (EDT)
     countdownTarget: "2027-09-26T18:00:00-04:00",

@@ -217,7 +217,7 @@ a { color: inherit; text-decoration: none; }
   animation-delay: var(--d);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
-.snap img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
+.snap img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; border-radius: 2px; }
 .snap:hover {
   animation-play-state: paused;
   transform: rotate(0deg) translateY(-10px) scale(1.03);
@@ -441,10 +441,11 @@ a { color: inherit; text-decoration: none; }
   .count-label { font-size: 9px; letter-spacing: 0.16em; }
   .section { padding: 88px 6%; scroll-margin-top: 100px; }
   .snapshots { flex-wrap: wrap; margin-top: -20px; }
-  .snap-wrap { flex: 0 0 62%; }
-  .snap-1 { margin: 0 auto 0 0; }
-  .snap-2 { margin: -90px 0 0 auto; }
-  .snap-3 { margin: -90px auto 0 4%; }
+  .snap-wrap { flex: 0 0 66%; }
+  /* overlap only the white bottom border, so no photo covers a face */
+  .snap-1 { margin: 0 auto 0 0; z-index: 1; }
+  .snap-2 { margin: -26px 0 0 auto; z-index: 2; }
+  .snap-3 { margin: -26px auto 0 3%; z-index: 3; }
   .snap { padding: 8px 8px 34px; }
   .story-wrap { padding-bottom: 120px; }
   .schedule-wrap { padding-top: 130px; padding-bottom: 140px; }
